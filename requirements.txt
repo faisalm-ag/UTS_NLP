@@ -1,22 +1,13 @@
-# Core Libraries
 numpy
 pandas
 matplotlib
 seaborn
-
-# NLP & Text Processing
 nltk
 spacy
 gensim
 wordcloud
 pyLDAvis
 scikit-learn
-
-# Deep Learning (opsional untuk NLP lanjutan)
 tensorflow==2.10
-
-# Environment & Notebook
 jupyter
-
-# Extra (opsional tapi sering dipakai)
 tqdm
